@@ -1,2 +1,5 @@
 # PhpStorm and IntelliJ IDEA
 .idea
+
+# Node
+node_modules
